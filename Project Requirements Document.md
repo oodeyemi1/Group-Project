@@ -1,8 +1,13 @@
 1. Introduction (20 pts)
+
 • Brief project description
-- A REST API that serves as an
+  - A REST API that serves as an interface between the user and iMDB to quickly reference an actor or a movie's information
+
 • Problem statement
+  - The 
+
 • Identify stakeholders
+  - 
 
 
 2. Requirements Gathering (20 pts)
