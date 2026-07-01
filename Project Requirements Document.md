@@ -4,10 +4,10 @@
   - A REST API that serves as an interface between the user and iMDB to quickly reference an actor or a movie's information
 
 • Problem statement
-  - The 
+  - Instagram's current algorithm advertises movies and puts random celebrities on your timeline without providing any further information. A quick link bewteen instagram and either iMDB or wikipedia would help sort out a lot of confusion
 
 • Identify stakeholders
-  - 
+  - everybody interested in movies or curious about the promotions advertized to them through instagram
 
 
 2. Requirements Gathering (20 pts)
